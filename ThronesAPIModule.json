@@ -1,0 +1,14 @@
+{
+    "statusCode": "{$.ThronesAPIModule.status}",
+    "data": {
+        "metaData": {
+            "requestId": "{$.Controller.request.headers.requestId}",
+            "transactionId": "{$.Controller.request.headers.transactionid}"
+        },
+        "status": "{$.ThronesSummarySwitchCase.status}",
+        "result": {
+            "details": "{$.ThronesAPIModule.response}"
+        },
+        "error": "{$.ThronesSummarySwitchCase.error}"
+    }
+}
