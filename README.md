@@ -39,3 +39,5 @@ This repository contains the configuration for the **Thrones API Wrapper** built
 ## Notes
 - Make sure to update your **appId** and **appKey** before running tests.  
 - This wrapper is for **testing/demo purposes only**.
+- appId → biizep
+- appKey → dibogezrelsss1ivbqcu
