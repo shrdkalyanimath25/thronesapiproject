@@ -13,7 +13,8 @@ This repository contains the configuration for the **Thrones API Wrapper** built
 2. Sync the wrapper and test using `curl`:
 
    ```bash
-   curl -X POST    -H "Content-Type: application/json"    -H "appId: <your-app-id>"    -H "appKey: <your-app-key>"    -H "transactionid: txn12345"    -d "{\"SAMPLE_FIELD\":\"any_value\"}"    "https://ind-thomas.dev.hyperverge.co/v1/test/ThronesAPIModule"
+   curl -X POST -H "Content-Type: application/json" -H "appId: biizep" -H "appKey: dibogezrelsss1ivbqcu" -H "transactionid: txn12345" -d "{\"SAMPLE_FIELD\":\"any_value\"}" "https://ind-thomas.dev.hyperverge.co/v1/test/ThronesAPIModule"
+
    ```
 
 3. The response will return Thrones character data.
