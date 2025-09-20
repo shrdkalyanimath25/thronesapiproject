@@ -1,0 +1,15 @@
+{
+  "moduleName": "InputValidationThrones",
+  "moduleType": "InputValidation",
+  "validationSchema": {
+    "type": "object",
+    "properties": {
+      "character": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "character"
+    ]
+  }
+}

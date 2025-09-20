@@ -1,0 +1,8 @@
+{
+  "default": {
+    "bodyParams": {},
+    "config": {
+      "thronesApiKey": "REPLACE_WITH_KEY"
+    }
+  }
+}

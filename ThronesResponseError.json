@@ -1,0 +1,15 @@
+{
+  "moduleName": "ThronesResponseError",
+  "moduleType": "ResponseBuilder",
+  "responseData": {
+    "statusCode": 500,
+    "data": {
+      "status": "failure",
+      "metaData": {
+        "requestId": "{$.Controller.request.headers.requestId}"
+      },
+      "error": "Failed to fetch Thrones API",
+      "vendorDetails": "{$.ThronesAPIModule.response}"
+    }
+  }
+}

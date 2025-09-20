@@ -1,0 +1,98 @@
+[
+  {
+    "moduleName": "InputValidationThrones",
+    "moduleType": "InputValidation",
+    "nextModule": [
+      {
+        "conditions": {
+          "all": [
+            {
+              "fact": "moduleName",
+              "operator": "equal",
+              "value": "InputValidationThrones"
+            }
+          ]
+        },
+        "event": {
+          "type": "message",
+          "params": {
+            "moduleName": "ThronesAPIModule"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "moduleName": "ThronesAPIModule",
+    "moduleType": "APIModule",
+    "nextModule": [
+      {
+        "conditions": {
+          "all": [
+            {
+              "fact": "moduleName",
+              "operator": "equal",
+              "value": "ThronesAPIModule"
+            }
+          ]
+        },
+        "event": {
+          "type": "message",
+          "params": {
+            "moduleName": "ThronesResponseSuccess"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "moduleName": "ThronesResponseSuccess",
+    "moduleType": "ResponseBuilder",
+    "nextModule": [
+      {
+        "conditions": {
+          "all": [
+            {
+              "fact": "moduleName",
+              "operator": "equal",
+              "value": "ThronesResponseSuccess"
+            }
+          ]
+        },
+        "event": {
+          "type": "message",
+          "params": {
+            "moduleName": "EndOfFlow"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "moduleName": "ThronesResponseError",
+    "moduleType": "ResponseBuilder",
+    "nextModule": [
+      {
+        "conditions": {
+          "all": [
+            {
+              "fact": "moduleName",
+              "operator": "equal",
+              "value": "ThronesResponseError"
+            }
+          ]
+        },
+        "event": {
+          "type": "message",
+          "params": {
+            "moduleName": "EndOfFlow"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "moduleName": "EndOfFlow",
+    "moduleType": "EndOfFlow"
+  }
+]
